@@ -4,10 +4,14 @@ This repository contains my daily Java and DSA practice programs.
 
 ## Topics Covered
 
-### Java Basics
-- Arrays
-- Linear Search
+## Java Programs
+- Array Sum
 - Largest Element
+- Second Largest Element
+- Smallest and Second Smallest Element
+- Linear Search
+- Binary Search
+- Reverse Array
 
 ### Object-Oriented Programming
 - Classes and Objects
@@ -15,6 +19,7 @@ This repository contains my daily Java and DSA practice programs.
 - Encapsulation
 - Inheritance
 - Types of Inheritance
+- Exception Handling 
 
 ## Goal
 To improve my Java programming,
