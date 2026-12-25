@@ -12,6 +12,7 @@ This repository contains my daily Java and DSA practice programs.
 - Linear Search
 - Binary Search
 - Reverse Array
+- Selection Sort
 
 ### Object-Oriented Programming
 - Classes and Objects
@@ -19,7 +20,9 @@ This repository contains my daily Java and DSA practice programs.
 - Encapsulation
 - Inheritance
 - Types of Inheritance
-- Exception Handling 
+- Exception Handling
+- Abstract Class Vs Interface
+
 
 ## Goal
 To improve my Java programming,
