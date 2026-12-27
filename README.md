@@ -1,10 +1,9 @@
-# Java-DSA-Practice
+Java & DSA Practice
 
-This repository contains my daily Java and DSA practice programs.
+Topics Covered
 
-## Topics Covered
+DSA Programs
 
-## Java Programs
 - Array Sum
 - Largest Element
 - Second Largest Element
@@ -13,18 +12,21 @@ This repository contains my daily Java and DSA practice programs.
 - Binary Search
 - Reverse Array
 - Selection Sort
+- Merge Sort
 
-### Object-Oriented Programming
+Java Programs
+
+Object-Oriented Programming
+
 - Classes and Objects
 - Constructors
 - Encapsulation
 - Inheritance
 - Types of Inheritance
 - Exception Handling
-- Abstract Class Vs Interface
+- Abstract Class vs Interface
+- Access Modifiers (Private, Public, Protected, Default)
 
+Goal
 
-## Goal
-To improve my Java programming,
-problem-solving and DSA skills
-for software engineering placements.
+To improve my Java programming, problem-solving and DSA skills for software engineering placements and internships.
